@@ -1,5 +1,7 @@
 # BG3 & Palworld Save Rescue Kit v1.0
 
+> **Download & Support on itch.io ($0 or Donate):** [https://yjynkiaw.itch.io/bg3-palworld-save-rescue](https://yjynkiaw.itch.io/bg3-palworld-save-rescue)
+
 ![BG3 & Palworld Save Rescue Kit v1.0](./poster_en.png)
 
 > **100% Local File-Level Rescue | Zero Memory Read / Zero Injection | Forced Verified ZIP Auto-Backup Before Every Write**
@@ -7,6 +9,8 @@
 Save hundreds of hours of progress from sudden crashes, corrupted save headers, broken Honour Mode flags, or Palworld GUID mismatches. Every single repair action automatically creates a verified ZIP snapshot in the **Backup Vault** first so you can roll back 100% byte-for-byte anytime.
 
 ## Download (Free Portable Windows EXE)
+
+- **itch.io Page ($0 or Donate):** [BG3 & Palworld Save Rescue Kit v1.0 on itch.io](https://yjynkiaw.itch.io/bg3-palworld-save-rescue)
 
 - **Direct Download (v1.0.0):** [BG3_Palworld_Save_Rescue_v1.0.exe](https://github.com/Aa8601213213/bg3-palworld-save-rescue/releases/latest)
 - Includes **Built-in Demo Saves** so you can safely test all 5 rescue workflows and Time-Machine rollback before touching real saves.
