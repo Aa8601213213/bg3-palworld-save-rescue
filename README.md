@@ -1,6 +1,9 @@
 # BG3 & Palworld Save Rescue Kit v1.0
 
-> **Download & Support on itch.io ($0 or Donate):** [https://yjynkiaw.itch.io/bg3-palworld-save-rescue](https://yjynkiaw.itch.io/bg3-palworld-save-rescue)
+[![Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/bg3-palworld-save-rescue)
+
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/bg3-palworld-save-rescue](https://yjynkiaw.itch.io/bg3-palworld-save-rescue)  
+> Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
 
 ![BG3 & Palworld Save Rescue Kit v1.0](./poster_en.png)
 
@@ -10,9 +13,8 @@ Save hundreds of hours of progress from sudden crashes, corrupted save headers, 
 
 ## Download (Free Portable Windows EXE)
 
-- **itch.io Page ($0 or Donate):** [BG3 & Palworld Save Rescue Kit v1.0 on itch.io](https://yjynkiaw.itch.io/bg3-palworld-save-rescue)
+- **itch.io Page (Free / Name Your Own Price on itch.io):** [BG3 & Palworld Save Rescue Kit v1.0 on itch.io](https://yjynkiaw.itch.io/bg3-palworld-save-rescue)
 
-- **Direct Download (v1.0.0):** [BG3_Palworld_Save_Rescue_v1.0.exe](https://github.com/Aa8601213213/bg3-palworld-save-rescue/releases/latest)
 - Includes **Built-in Demo Saves** so you can safely test all 5 rescue workflows and Time-Machine rollback before touching real saves.
 
 ## Baldur's Gate 3 Rescue Modules
